@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services | PawPerfect Pet Care</title>
+<meta name="description" content="Browse pet care services and get an instant price estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&amp;family=Nunito:wght@400;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/script.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a class="logo" href="index.html" aria-label="PawPerfect Pet Care home">&#128062; Paw<span>Perfect</span></a>
+<div class="header-actions">
+<button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Toggle dark mode">&#127763; Theme</button>
+<button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">&#9776;</button>
+</div>
+<nav id="site-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="services.html" aria-current="page">Services</a></li><li><a href="booking.html">Book Now</a></li><li><a href="about.html">About &amp; FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+</div>
+</header>
+<main id="main">
+<div class="page-banner"><div class="container"><h1>Our Services</h1><p>Choose the perfect care for your pet</p></div></div>
+<section><div class="container">
+<div class="filters" role="group" aria-label="Filter services by pet type">
+<button class="filter-btn" data-filter="all" aria-pressed="true">All pets</button>
+<button class="filter-btn" data-filter="dog" aria-pressed="false">Dogs</button>
+<button class="filter-btn" data-filter="cat" aria-pressed="false">Cats</button>
+<button class="filter-btn" data-filter="small" aria-pressed="false">Small pets</button></div>
+<div class="grid grid-3"><article class="card service-card" data-pets="dog"><div class="icon" aria-hidden="true">&#128021;</div><h3>Dog Walking</h3><p>Energetic 30-minute walks with GPS-tracked routes and photo updates.</p><p><span class="price">$25</span> per walk</p></article><article class="card service-card" data-pets="dog cat"><div class="icon" aria-hidden="true">&#9986;&#65039;</div><h3>Grooming</h3><p>Bath, brush, nail trim and ear clean using gentle, pet-safe products.</p><p><span class="price">$60</span> per session</p></article><article class="card service-card" data-pets="dog cat small"><div class="icon" aria-hidden="true">&#127968;</div><h3>Overnight Boarding</h3><p>A cosy, supervised home-style stay with play time and bedtime cuddles.</p><p><span class="price">$55</span> per night</p></article><article class="card service-card" data-pets="cat"><div class="icon" aria-hidden="true">&#128008;</div><h3>Cat Sitting</h3><p>Daily home visits for feeding, litter care, play and companionship.</p><p><span class="price">$30</span> per visit</p></article><article class="card service-card" data-pets="dog"><div class="icon" aria-hidden="true">&#127891;</div><h3>Puppy Training</h3><p>Positive-reinforcement basics: sit, stay, recall and lead manners.</p><p><span class="price">$45</span> per class</p></article><article class="card service-card" data-pets="small"><div class="icon" aria-hidden="true">&#128048;</div><h3>Small Pet Care</h3><p>Feeding, cage cleaning and health checks for rabbits, guinea pigs and birds.</p><p><span class="price">$20</span> per visit</p></article></div></div></section>
+<section style="background:var(--card)"><div class="container"><h2>Price estimator</h2><p>Get an instant quote. Two or more pets receive a 10% discount.</p>
+<form id="estimator" style="max-width:520px">
+<div><label for="service">Service</label><select id="service" name="service"><option value="Dog Walking" data-price="25">Dog Walking ($25 per walk)</option><option value="Grooming" data-price="60">Grooming ($60 per session)</option><option value="Overnight Boarding" data-price="55">Overnight Boarding ($55 per night)</option><option value="Cat Sitting" data-price="30">Cat Sitting ($30 per visit)</option><option value="Puppy Training" data-price="45">Puppy Training ($45 per class)</option><option value="Small Pet Care" data-price="20">Small Pet Care ($20 per visit)</option></select></div>
+<div><label for="qty">Number of visits / nights / sessions</label><input type="number" id="qty" name="qty" min="1" max="30" value="1"></div>
+<div><label for="pets">Number of pets</label><input type="number" id="pets" name="pets" min="1" max="6" value="1"></div>
+<button class="btn" type="submit">Calculate</button></form>
+<div class="result" id="estResult" hidden aria-live="polite"><p>Estimated total:</p><p class="total" id="estTotal"></p><p id="estNote"></p><a class="btn" href="booking.html">Book this service</a></div>
+</div></section>
+</main>
+<footer class="site-footer">
+<div class="container footer-grid">
+<div><strong>&#128062; PawPerfect Pet Care</strong><p>Loving care for your pets, every day.</p></div>
+<div><strong>Contact</strong><p>12 Wattle Street, Sydney NSW 2000<br>Phone: (02) 5550 1234<br><a href="mailto:hello@pawperfect.example">hello@pawperfect.example</a></p></div>
+<div><strong>Opening hours</strong><p>Mon-Fri 7am-7pm<br>Sat-Sun 8am-5pm</p></div>
+</div>
+<p class="center">&copy; 2026 PawPerfect Pet Care. Student project for ICT726 Web Development.</p>
+</footer>
+</body>
+</html>
